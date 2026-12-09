@@ -10,9 +10,9 @@ Control co-design optimizes the physical system and its controller together rath
 
 | Component | Purpose |
 |-----------|---------|
-| `single-link-codesign/` | DP + control co-design optimization on the single-link manipulator |
-| `single-link-batch/` | Vectorized batch-simulation variant of the single-link DP study |
-| `hpc-massdamper/` | HPC-oriented, vectorized DP batch simulation on a mass–damper system |
+| [single-link-codesign/](single-link-codesign/README.md) | DP + control co-design optimization on the single-link manipulator |
+| [single-link-batch/](single-link-batch/README.md) | Vectorized batch-simulation variant of the single-link DP study |
+| [hpc-massdamper/](hpc-massdamper/README.md) | HPC-oriented, vectorized DP batch simulation on a mass–damper system |
 | Simulink models (`.slx`) | Plant models driven by the DP-optimal control for validation |
 | `simulink_state_update_fn.m`, `trace_state_update_fn.m` | State-update hooks linking the DP solver to Simulink |
 
